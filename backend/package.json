@@ -23,6 +23,9 @@
   "author": "",
   "license": "ISC",
   "type": "module",
+  "overrides": {
+    "effect": "3.22.1"
+  },
   "dependencies": {
     "@prisma/adapter-mariadb": "^7.10.1",
     "@prisma/client": "^7.10.1",

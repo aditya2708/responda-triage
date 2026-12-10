@@ -314,8 +314,10 @@ melakukan override kategori, lalu mencetak hasil. Base URL bisa diubah:
   bisa ditukar tanpa mengubah alur.
 - Worker berjalan in-process, cocok untuk skala kecil. Untuk multi-instance, gunakan klaim
   `SELECT ... FOR UPDATE SKIP LOCKED` atau queue eksternal.
-- `npm audit` backend menampilkan advisory **dev-only** pada dependency `effect` milik CLI
-  Prisma. Tidak dipakai saat runtime aplikasi; akan hilang saat Prisma merilis perbaikan.
+- Dependency `effect` yang dibawa transitif oleh Prisma CLI sebelumnya memiliki advisory
+  **high** (ReDoS pada parser schema). Di-pin lewat `npm overrides` ke **3.22.1** yang sudah
+  dipatch; `npm audit --omit=dev` sekarang menghasilkan **0 vulnerabilities**. Override ini
+  perlu ditinjau ulang saat Prisma di-upgrade.
 - Model DeepSeek dapat berbeda antar akun; sesuaikan `LLM_MODEL` tanpa mengubah kode.
 
 ## Dokumen Tambahan

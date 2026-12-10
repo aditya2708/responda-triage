@@ -137,6 +137,7 @@ Tidak perlu menulis kode Laravel.
 | 10 | Seed menumpuk audit log | Upsert tidak membersihkan `sync_logs` | Hapus log demo sebelum seed |
 | 11 | Prisma generate di Docker butuh env | `prisma.config.ts` memanggil `env('DATABASE_URL')` | Dummy `DATABASE_URL` di build stage |
 | 12 | Import ganda di test | Sisa iterasi | Gabungkan import dari modul yang sama |
+| 13 | Advisory high `effect@3.20.0` (transitive Prisma) | `npm audit --omit=dev` | Pin `overrides.effect=3.22.1`; audit production menjadi **0 vulnerabilities**, build/test/Docker tetap lulus |
 
 ## 7. Yang Diverifikasi Manual (Bukan Hanya “Percaya AI”)
 

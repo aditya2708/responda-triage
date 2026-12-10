@@ -1,0 +1,8 @@
+node_modules
+dist
+generated
+tests
+coverage
+.env
+.env.*
+*.log

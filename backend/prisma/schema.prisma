@@ -1,0 +1,97 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+enum Category {
+  BUG_TECHNICAL
+  BILLING
+  FEATURE_REQUEST
+  GENERAL_INQUIRY
+}
+
+enum Sentiment {
+  POSITIVE
+  NEUTRAL
+  NEGATIVE
+}
+
+enum Urgency {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum AiStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  FAILED
+}
+
+enum SyncStatus {
+  SKIPPED
+  PENDING
+  SUCCESS
+  FAILED
+}
+
+enum SyncChannel {
+  NOTION
+  WHATSAPP
+}
+
+enum SyncLogStatus {
+  SUCCESS
+  FAILED
+}
+
+model Incident {
+  id               BigInt     @id @default(autoincrement())
+  messageId        String     @unique @map("message_id") @db.VarChar(100)
+  senderPhone      String     @map("sender_phone") @db.VarChar(20)
+  customerName     String     @map("customer_name") @db.VarChar(100)
+  messageText      String     @map("message_text") @db.Text
+  receivedAt       DateTime   @map("received_at") @db.DateTime(3)
+  category         Category?
+  sentiment        Sentiment?
+  urgency          Urgency?
+  summary          String?    @db.VarChar(500)
+  aiStatus         AiStatus   @default(PENDING) @map("ai_status")
+  aiIsFallback     Boolean    @default(false) @map("ai_is_fallback")
+  notionStatus     SyncStatus @default(SKIPPED) @map("notion_status")
+  whatsappStatus   SyncStatus @default(SKIPPED) @map("whatsapp_status")
+  notionAttempts   Int        @default(0) @map("notion_attempts")
+  whatsappAttempts Int        @default(0) @map("whatsapp_attempts")
+  lastError        String?    @map("last_error") @db.Text
+  isManualOverride Boolean    @default(false) @map("is_manual_override")
+  createdAt        DateTime   @default(now()) @map("created_at") @db.DateTime(3)
+  updatedAt        DateTime   @updatedAt @map("updated_at") @db.DateTime(3)
+  syncLogs         SyncLog[]
+
+  @@index([urgency])
+  @@index([category])
+  @@index([aiStatus])
+  @@index([createdAt])
+  @@map("incidents")
+}
+
+model SyncLog {
+  id           BigInt        @id @default(autoincrement())
+  incidentId   BigInt        @map("incident_id")
+  incident     Incident      @relation(fields: [incidentId], references: [id], onDelete: Cascade)
+  channel      SyncChannel
+  attempt      Int
+  status       SyncLogStatus
+  errorMessage String?       @map("error_message") @db.Text
+  durationMs   Int?          @map("duration_ms")
+  createdAt    DateTime      @default(now()) @map("created_at") @db.DateTime(3)
+
+  @@index([incidentId, channel])
+  @@map("sync_logs")
+}

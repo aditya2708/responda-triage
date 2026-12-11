@@ -17,14 +17,6 @@ for (const file of candidateEnvFiles) {
   }
 }
 
-const booleanFromEnv = z.preprocess((value) => {
-  if (typeof value === 'boolean') return value;
-  if (typeof value === 'string') {
-    return ['true', '1', 'yes', 'on'].includes(value.toLowerCase());
-  }
-  return value;
-}, z.boolean());
-
 const envSchema = z.object({
   NODE_ENV: z
     .enum(['development', 'test', 'production'])
@@ -47,7 +39,6 @@ const envSchema = z.object({
   LLM_MODEL: z.string().default('deepseek-chat'),
   LLM_TIMEOUT_MS: z.coerce.number().int().positive().default(20000),
 
-  MOCK_EXTERNAL: booleanFromEnv.default(true),
   MOCK_NOTION_FAIL_FIRST: z.coerce.number().int().min(0).default(0),
   MOCK_WHATSAPP_FAIL_FIRST: z.coerce.number().int().min(0).default(0),
   HTTP_TIMEOUT_MS: z.coerce.number().int().positive().default(5000),

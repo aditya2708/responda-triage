@@ -282,7 +282,6 @@ melakukan override kategori, lalu mencetak hasil. Base URL bisa diubah:
 | `LLM_API_KEY` | kosong/placeholder | API key DeepSeek |
 | `LLM_MODEL` | `deepseek-chat` | Nama model (sesuaikan akun) |
 | `LLM_TIMEOUT_MS` | `20000` | Timeout request LLM |
-| `MOCK_EXTERNAL` | `true` | Gunakan mock integrasi |
 | `MOCK_NOTION_FAIL_FIRST` | `0` | N call pertama Notion dibuat gagal |
 | `MOCK_WHATSAPP_FAIL_FIRST` | `0` | N call pertama WhatsApp dibuat gagal |
 | `HTTP_TIMEOUT_MS` | `5000` | Timeout per request integrasi |

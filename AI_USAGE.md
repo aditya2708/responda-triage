@@ -33,7 +33,7 @@ Environment: Windows 11, Node.js 22, Docker Desktop + WSL2, MySQL 8.4 container.
 
 1. **Memahami studi kasus** — membaca `Technical Study Case.md`, memetakan deliverable A–D,
    lalu mendiskusikan stack sebelum menulis kode.
-2. **Perencanaan** — membuat `docs/PLAN.md`, `docs/MILESTONES.md`, `docs/REQUIREMENTS.md`.
+2. **Perencanaan** — menyusun dokumen perencanaan internal (tidak disertakan dalam repo submission).
 3. **Implementasi bertahap** — backend → AI triage → sync/retry → frontend → Docker → docs.
 4. **Verifikasi** — build TypeScript, 24 test backend, e2e smoke Docker, QA visual dengan
    Edge headless + Playwright, dan uji LLM nyata (`ai_is_fallback=0`).
@@ -111,7 +111,7 @@ Tidak perlu menulis kode Laravel.
 
 | Area | Kontribusi AI | Verifikasi |
 | --- | --- | --- |
-| Dokumentasi rencana | Draft PLAN/MILESTONES/REQUIREMENTS | Dibaca & disesuaikan dengan kondisi nyata |
+| Dokumentasi perencanaan | Draft rencana & milestone internal | Tidak disertakan dalam repo submission |
 | Backend scaffold | Express app, env Zod, logger, error handler, health route | `npm run build`, health E2E |
 | Prisma schema & migrasi | Model incidents/sync_logs, enum, index | Migrasi diterapkan, query berjalan |
 | AI triage | Prompt, client DeepSeek, safe parser, fallback | 12 test webhook/triage |
@@ -174,5 +174,5 @@ Tidak perlu menulis kode Laravel.
 
 Saya menggunakan AI sebagai alat bantu percepatan, bukan pengganti pemahaman. Seluruh alur
 utama (webhook → validasi → simpan → worker → LLM/fallback → sync/retry → dashboard) sudah
-saya jalankan dan verifikasi. Poin-poin yang perlu dijelaskan saat walkthrough disiapkan di
-[`docs/WALKTHROUGH.md`](docs/WALKTHROUGH.md).
+saya jalankan dan verifikasi. Poin-poin yang perlu dijelaskan saat walkthrough saya siapkan
+secara terpisah di luar repository.

@@ -258,7 +258,7 @@ melakukan override kategori, lalu mencetak hasil. Base URL bisa diubah:
 │   └── Dockerfile
 ├── tests/e2e/smoke.mjs      # smoke test stack Docker
 ├── docker/mysql/init/       # grant shadow DB untuk development
-├── docs/                    # plan, milestone, requirement, screenshots
+├── docs/screenshots/        # screenshot untuk README
 ├── docker-compose.yml
 ├── .env.example
 ├── REVIEW_NOTES.md          # analisis code review Laravel (Bagian C)
@@ -323,7 +323,3 @@ melakukan override kategori, lalu mencetak hasil. Base URL bisa diubah:
 
 - [`REVIEW_NOTES.md`](REVIEW_NOTES.md) — analisis code review & regresi Laravel (Bagian C)
 - [`AI_USAGE.md`](AI_USAGE.md) — transparansi penggunaan AI Coding Assistant (Bagian D)
-- [`docs/WALKTHROUGH.md`](docs/WALKTHROUGH.md) — panduan demo & tanya jawab
-- [`docs/PLAN.md`](docs/PLAN.md) — rencana teknis & arsitektur
-- [`docs/MILESTONES.md`](docs/MILESTONES.md) — progres pengerjaan
-- [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md) — checklist deliverable

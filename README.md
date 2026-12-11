@@ -1,4 +1,4 @@
-# Sinyal — Smart Customer Feedback & Incident Triage
+# Feedback Triage — Smart Customer Feedback & Incident Triage
 
 Sistem otomatisasi untuk menerima keluhan pelanggan dari webhook (simulasi WhatsApp),
 menganalisisnya dengan AI, menyinkronkan insiden ke Notion/WhatsApp (mock), dan memantau
@@ -6,7 +6,7 @@ semuanya dari dashboard operasional React.
 
 Proyek ini dibuat untuk **Technical Study Case — Smart Customer Feedback & Incident Triage System**.
 
-![Dashboard Sinyal](docs/screenshots/dashboard.png)
+![Dashboard Feedback Triage](docs/screenshots/dashboard.png)
 
 ## Fitur
 
@@ -303,7 +303,7 @@ melakukan override kategori, lalu mencetak hasil. Base URL bisa diubah:
 - **Manual override** — perubahan ditandai `is_manual_override`; jika urgensi dinaikkan ke
   High/Critical dan belum pernah sync, sinkronisasi dipicu otomatis.
 - **Prisma 7.10.1** dipilih karena Prisma 8 masih release candidate saat proyek dibuat.
-- **Design dashboard** memakai arah “meja sinyal operasional”: command bar navy, rail prioritas,
+- **Design dashboard** memakai arah “meja triase operasional”: command bar navy, rail prioritas,
   instrument strip, dan dispatch log — bukan template kartu SaaS generik.
 
 ## Keterbatasan & Catatan

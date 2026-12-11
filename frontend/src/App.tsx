@@ -135,7 +135,7 @@ export function App() {
           <div className="brand">
             <BrandMark />
             <div>
-              <span className="brand__name">Sinyal</span>
+              <span className="brand__name">Feedback Triage</span>
               <span className="brand__tagline">
                 Meja triase keluhan pelanggan
               </span>

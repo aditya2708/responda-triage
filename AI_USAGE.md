@@ -85,7 +85,7 @@ endpoint incidents, metrics, override kategori, dan retry-sync beserta test-nya.
 ### 4.6 Dashboard
 
 ```text
-Buat dashboard React (Vite + TypeScript) dengan arah visual "meja sinyal operasional":
+Buat dashboard React (Vite + TypeScript) dengan arah visual "meja triase operasional":
 command bar navy, rail prioritas, instrument strip, dan dispatch log. Jangan memakai template
 kartu SaaS generik. Sertakan filter urgensi, override, retry, loading/empty/error state, dan
 layout mobile.

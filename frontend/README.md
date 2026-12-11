@@ -1,4 +1,4 @@
-# Frontend — Sinyal Dashboard
+# Frontend — Feedback Triage Dashboard
 
 Dashboard operasional React untuk **Smart Customer Feedback & Incident Triage System**.
 
@@ -37,7 +37,7 @@ src/
 
 ## Catatan desain
 
-- Arah visual: “meja sinyal operasional” — command bar navy, rail prioritas,
+- Arah visual: “meja triase operasional” — command bar navy, rail prioritas,
   instrument strip, dan dispatch log.
 - Tipografi: Sora (UI) + Newsreader (angka/heading), dibundel lewat Fontsource.
 - Desktop memakai tabel; layar ≤900px memakai kartu agar badge, status sync, dan aksi

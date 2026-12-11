@@ -74,7 +74,7 @@ async function processNextIncident(): Promise<boolean> {
 }
 
 /**
- * Sinyal agar worker segera memeriksa antrean (tanpa menunggu polling).
+ * Beri sinyal agar worker segera memeriksa antrean (tanpa menunggu polling).
  */
 export function notifyTriageWorker(): void {
   if (kickScheduled) {

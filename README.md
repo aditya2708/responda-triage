@@ -1,4 +1,4 @@
-# Feedback Triage — Smart Customer Feedback & Incident Triage
+# Responda — Smart Customer Feedback & Incident Triage
 
 Sistem otomatisasi untuk menerima keluhan pelanggan dari webhook (simulasi WhatsApp),
 menganalisisnya dengan AI, menyinkronkan insiden ke Notion/WhatsApp (mock), dan memantau
@@ -6,7 +6,7 @@ semuanya dari dashboard operasional React.
 
 Proyek ini dibuat untuk **Technical Study Case — Smart Customer Feedback & Incident Triage System**.
 
-![Dashboard Feedback Triage](docs/screenshots/dashboard.png)
+![Dashboard Responda](docs/screenshots/dashboard.png)
 
 ## Fitur
 

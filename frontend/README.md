@@ -1,4 +1,4 @@
-# Frontend — Feedback Triage Dashboard
+# Frontend — Responda Dashboard
 
 Dashboard operasional React untuk **Smart Customer Feedback & Incident Triage System**.
 

@@ -16,7 +16,7 @@ dan batas kemampuan** sistem.
 
 ## 2. Pitch 30 Detik
 
-> “Ini customer feedback triage system. Pesan pelanggan masuk lewat webhook, disimpan ke
+> “Ini **Responda**, customer feedback triage system. Pesan pelanggan masuk lewat webhook, disimpan ke
 > MySQL, lalu dianalisis AI untuk menentukan kategori, sentimen, urgensi, dan ringkasan.
 > Kalau High/Critical, sistem otomatis membuat tiket Notion dan mengirim balasan WhatsApp.
 > Tim operasional memantau semuanya di dashboard, bisa mengoreksi hasil AI, dan mengulang

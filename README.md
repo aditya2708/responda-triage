@@ -28,7 +28,7 @@ Dibuat untuk **Technical Study Case — Smart Customer Feedback & Incident Triag
 | --- | --- |
 | Backend | Node.js 22, Express 5, TypeScript strict |
 | Database | MySQL 8.4, Prisma ORM 7.10.1 |
-| AI | DeepSeek API via SDK `openai`, Zod, fallback deterministik |
+| AI | DeepSeek API + fallback keyword |
 | Frontend | React 19, Vite 8, TanStack Query |
 | Testing | Vitest 5 + Supertest |
 | Container | Docker multi-stage, nginx, Docker Compose |

@@ -14,6 +14,12 @@ export class AppError extends Error {
   }
 }
 
+function isBodyParserError(
+  error: unknown,
+): error is SyntaxError & { body?: unknown } {
+  return error instanceof SyntaxError && 'body' in error;
+}
+
 export function notFoundHandler(req: Request, res: Response): void {
   res.status(404).json({
     error: {
@@ -35,6 +41,16 @@ export function errorHandler(
         code: 'VALIDATION_ERROR',
         message: 'Payload request tidak valid',
         details: err.issues,
+      },
+    });
+    return;
+  }
+
+  if (isBodyParserError(err)) {
+    res.status(400).json({
+      error: {
+        code: 'INVALID_JSON',
+        message: 'Body request harus berupa JSON yang valid',
       },
     });
     return;

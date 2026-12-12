@@ -91,6 +91,16 @@ describe('POST /api/webhooks/incoming-message', () => {
     expect(response.body.error.code).toBe('VALIDATION_ERROR');
   });
 
+  it('menolak body JSON yang rusak dengan 400', async () => {
+    const response = await request(app)
+      .post('/api/webhooks/incoming-message')
+      .set('Content-Type', 'application/json')
+      .send('{"message_id":');
+
+    expect(response.status).toBe(400);
+    expect(response.body.error.code).toBe('INVALID_JSON');
+  });
+
   it('mengembalikan 200 duplicate dan tidak membuat baris baru untuk message_id sama', async () => {
     const payload = buildPayload('duplicate');
 

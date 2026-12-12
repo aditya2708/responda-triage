@@ -6,7 +6,7 @@ dist/
 backend/generated/
 coverage/
 
-# Environment (JANGAN commit nilai asli)
+# Environment
 .env
 .env.local
 .env.*.local
@@ -27,5 +27,6 @@ Thumbs.db
 # Test / tooling
 .vitest/
 
-# Personal (bukan bagian submission)
+
 form.txt
+CV*.pdf
